@@ -33,7 +33,7 @@ const router = createRouter({
     },
     {
       path: '/admin',
-      component: () => import('../views/admin/AdminLayout.vue'), // 🧱 Layout utama admin
+      component: () => import('../views/admin/AdminLayout.vue'), // Layout utama admin
       children: [
         {
           path: 'dashboard',
@@ -56,7 +56,7 @@ const router = createRouter({
   ],
 })
 
-// 🛡️ Navigation Guard
+// Navigation Guard
 router.beforeEach((to, from, next) => {
   const isLoggedIn = localStorage.getItem("isAdminLoggedIn") === "true";
   if (to.path.startsWith("/admin") && to.path !== "/admin/login" && !isLoggedIn) {

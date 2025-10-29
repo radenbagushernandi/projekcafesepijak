@@ -1,10 +1,10 @@
 <script setup>
-/* Tidak perlu import apa pun untuk halaman ini */
+
 </script>
 
 <template>
   <main class="home-page">
-    <!-- 🌟 Hero Section -->
+    <!--  Hero Section -->
     <section class="hero">
       <div class="hero-content">
         <h2>Selamat Datang di <span>Cafe Sepijak</span></h2>
@@ -15,7 +15,7 @@
       </div>
     </section>
 
-    <!-- 🏡 About Section -->
+    <!--  About Section -->
     <section class="about">
       <h3>Tentang Kami</h3>
       <p>
@@ -26,7 +26,7 @@
       </p>
     </section>
 
-    <!-- ⚡ Footer -->
+    <!--  Footer -->
     <footer>
       <p>© 2025 <strong>Cafe Sepijak</strong>. Semua hak cipta dilindungi.</p>
     </footer>
@@ -34,7 +34,7 @@
 </template>
 
 <style scoped>
-/* 🌌 Struktur Halaman */
+/*  Struktur Halaman */
 .home-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #1b1b2f 0%, #2e2a52 50%, #473087 100%);
@@ -46,7 +46,7 @@
   animation: fadeIn 0.6s ease-in;
 }
 
-/* 🌟 Hero Section */
+/*  Hero Section */
 .hero {
   width: 100%;
   height: 85vh;
@@ -79,7 +79,7 @@
   margin-bottom: 30px;
 }
 
-/* ☕ Tombol */
+/*  Tombol */
 .btn {
   background: linear-gradient(90deg, #8be9fd, #bd93f9);
   color: #1b1b2f;
@@ -97,7 +97,7 @@
   filter: brightness(1.1);
 }
 
-/* 🏡 About Section */
+/*  About Section */
 .about {
   max-width: 900px;
   text-align: center;
@@ -122,7 +122,7 @@
   color: #eaeaea;
 }
 
-/* ⚡ Footer */
+/*  Footer */
 footer {
   width: 100%;
   text-align: center;
@@ -134,7 +134,7 @@ footer {
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* 🌈 Animasi */
+/*  Animasi */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -146,7 +146,7 @@ footer {
   }
 }
 
-/* 📱 Responsif */
+/*  Responsif */
 @media (max-width: 768px) {
   .hero h2 {
     font-size: 1.8rem;

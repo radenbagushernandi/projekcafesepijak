@@ -3,14 +3,14 @@
     <div class="feedback-container">
       <h1 class="title">Form Kritik & Saran - Cafe Sepijak</h1>
 
-      <!-- 🧍 Data Dasar Pengunjung -->
+      <!--  Data Dasar Pengunjung -->
       <section class="section">
         <h2>Data Dasar Pengunjung</h2>
         <div class="form-row">
           <input type="text" placeholder="Nama Lengkap Anda" />
           <input type="text" placeholder="Nomor (HP / ID Nota)" />
 
-          <!-- 🕒 Date & Time Picker -->
+          <!--  Date & Time Picker -->
           <div class="datetime-group">
             <label>Waktu Kunjungan</label>
             <div class="datetime-inputs">
@@ -21,7 +21,7 @@
         </div>
       </section>
 
-      <!-- 💼 Identitas Pelayanan -->
+      <!--  Identitas Pelayanan -->
       <section class="section">
         <h2>Identitas Pelayanan</h2>
         <div class="form-row">
@@ -37,7 +37,7 @@
         </div>
       </section>
 
-      <!-- 📝 Isi Saran & Feedback -->
+      <!--  Isi Saran & Feedback -->
       <section class="section">
         <h2>Isi Saran & Feedback</h2>
         <div class="form-column">
@@ -45,7 +45,7 @@
           <textarea placeholder="Kesan & Pesan..."></textarea>
         </div>
 
-        <!-- ⭐ Rating -->
+        <!--  Rating -->
         <div class="rating-section">
           <p>Berikan Rating</p>
           <div class="stars">
@@ -64,7 +64,7 @@
         </div>
       </section>
 
-      <!-- 📍 Lokasi & Bonus -->
+      <!--  Lokasi & Bonus -->
       <section class="section">
         <h2>Lokasi & Bonus</h2>
         <div class="location-box">
@@ -82,7 +82,7 @@
         </div>
       </section>
 
-      <!-- ⏱ Durasi Pelayanan -->
+      <!--  Durasi Pelayanan -->
       <section class="section">
         <h2>Durasi Pelayanan</h2>
         <div class="form-row">
@@ -96,7 +96,7 @@
         </div>
       </section>
 
-      <!-- 🔘 Tombol Kirim -->
+      <!--  Tombol Kirim -->
       <button class="submit-btn">Kirim Saran</button>
     </div>
   </div>
@@ -116,7 +116,7 @@ const setRating = (value) => {
 </script>
 
 <style scoped>
-/* 🌌 Struktur Halaman */
+/*  Struktur Halaman */
 .feedback-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #1b1b2f 0%, #2e2a52 50%, #473087 100%);
@@ -128,7 +128,7 @@ const setRating = (value) => {
   animation: fadeIn 0.6s ease-in;
 }
 
-/* 🧊 Kartu Utama */
+/*  Kartu Utama */
 .feedback-container {
   width: 100%;
   max-width: 900px;
@@ -141,7 +141,7 @@ const setRating = (value) => {
   color: #fff;
 }
 
-/* ✨ Judul */
+/*  Judul */
 .title {
   text-align: center;
   font-size: 2rem;
@@ -152,7 +152,7 @@ const setRating = (value) => {
   -webkit-text-fill-color: transparent;
 }
 
-/* 📦 Section */
+/*  Section */
 .section {
   margin-bottom: 35px;
 }
@@ -166,7 +166,7 @@ const setRating = (value) => {
   padding-left: 10px;
 }
 
-/* 🧍 Input & Form */
+/*  Input & Form */
 .form-row {
   display: flex;
   flex-wrap: wrap;
@@ -206,13 +206,13 @@ textarea:focus {
   outline: none;
 }
 
-/* ✅ Warna teks dropdown */
+/*  Warna teks dropdown */
 option {
   color: #1b1b2f;
   background-color: #ffffff;
 }
 
-/* 🗓️ DateTime Group */
+/*  DateTime Group */
 .datetime-group {
   display: flex;
   flex-direction: column;
@@ -246,7 +246,7 @@ option {
   box-shadow: 0 0 8px rgba(189, 147, 249, 0.6);
 }
 
-/* 🗂️ Upload Nota */
+/*  Upload Nota */
 .upload-box {
   display: flex;
   align-items: center;
@@ -269,7 +269,7 @@ option {
   filter: brightness(1.1);
 }
 
-/* ⭐ Rating */
+/*  Rating */
 .rating-section {
   margin-top: 16px;
 }
@@ -301,7 +301,7 @@ option {
   transform: scale(1.2);
 }
 
-/* 📍 Lokasi */
+/*  Lokasi */
 .location-box {
   display: flex;
   flex-wrap: wrap;
@@ -351,7 +351,7 @@ option {
   color: #e3dcff;
 }
 
-/* 🚀 Tombol Submit */
+/*  Tombol Submit */
 .submit-btn {
   display: block;
   width: 100%;
@@ -372,7 +372,7 @@ option {
   filter: brightness(1.1);
 }
 
-/* 🌈 Animasi */
+/*  Animasi */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -384,7 +384,7 @@ option {
   }
 }
 
-/* 📱 Responsif */
+/*  Responsif */
 @media (max-width: 768px) {
   .feedback-container {
     padding: 35px 25px;
